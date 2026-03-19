@@ -10,3 +10,4 @@ start "" ".\delivery\CybertrustDeviceiDImporter.exe"
 if exist ".\CybertrustDeviceiDImporter.exe" (
 start "" ".\CybertrustDeviceiDImporter.exe"
 )
+#
